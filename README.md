@@ -1,138 +1,99 @@
-# E-Commerce Customer Churn SQL Project
+Project Title 
 
-This project focuses on end-to-end **data cleaning, transformation, and exploratory analysis** of an e-commerce customer churn dataset using **MySQL**.  
-The objective is to understand churn behavior, customer engagement patterns, and purchasing behavior to support strategic business decisions.
+E-Commerce Customer Churn SQL Project
 
----
+📝 Description
 
-## ✅ Project Overview
+This project focuses on data cleaning, transformation, and exploratory analysis of an e-commerce customer churn dataset using MySQL.
+It explores customer behavior, churn patterns, and purchase insights to support data-driven business decisions.
 
-This SQL project demonstrates:
+⚙️ Getting Started
+Dependencies
 
-- Data Cleaning  
-- Handling Missing Values  
-- Outlier Detection & Removal  
-- Standardizing Text Columns  
-- Feature Engineering  
-- Column Transformations  
-- JOINS, Subqueries, Views  
-- Exploratory Data Analysis (EDA) Using SQL  
-- Churn Insights & Customer Behavior Analysis  
+MySQL Server 8.0+
 
-It is suitable for:
+MySQL Workbench
 
-- Data Analyst Profiles  
-- SQL Practice  
-- Portfolio Projects  
-- Interview Demonstrations  
+SQL-compatible environment
 
----
+GitHub (for version control)
 
-## ✅ Dataset Description
+Installing
 
-The dataset includes:
+Clone or download the repository.
 
-- Customer demographics  
-- App usage behavior  
-- Order data  
-- Complaint records  
-- Cashback data  
-- Churn status  
-- Warehouse distance  
-- Payment modes  
-- Preferred order categories  
-- Return data (via an additional table)
+Open MySQL Workbench.
 
----
+Run the SQL scripts sequentially:
 
-## ✅ Key SQL Tasks Completed
+ecommerce_customer_churn_project.sql
 
-### **1. Data Cleaning**
-- Handled missing values using mean and mode imputation  
-- Removed extreme outliers  
-- Standardized inconsistent text values  
-- Renamed and dropped columns  
-- Fixed categorical inconsistencies  
+customer_returns.sql
 
-### **2. Feature Engineering**
-- Created:
-  - `ComplaintReceived`
-  - `ChurnStatus`
-  - Distance categories  
-- Added new tables (customer_returns)
+▶️ Executing Program
+How to Run
 
-### **3. Data Transformation**
-- Updated text categories for uniformity  
-- Standardized payment modes  
-- Created new derived columns  
+Import and execute the SQL file in MySQL Workbench.
 
-### **4. Exploratory Data Analysis**
-Performed analysis to find:
+Review each section to understand:
 
-- Churn vs Active customer counts  
-- Average tenure of churned customers  
-- Payment mode preferences  
-- Complaint analysis  
-- Customer categories based on warehouse distance  
-- Gender distribution of complaints  
-- City tier influence on churn  
-- Preferred ordering category insights  
-- Coupon usage trends  
-- Device usage behavior  
-- High-value customer analysis  
+Data Cleaning
 
-### **5. Relational Analysis**
-- Joined customer churn data with return records  
-- Displayed churn + complaint + return behavior  
+Feature Engineering
 
----
+Exploratory Analysis
 
-## ✅ Project Files
+Observe insights like churn trends, payment preferences, and customer segmentation.
 
-| File | Description |
-|------|-------------|
-| `ecommerce_customer_churn_project.sql` | Contains all SQL cleaning, transformation, and analysis queries |
-| `customer_returns.sql` | Table creation + data insertion for returns |
-| `README.md` | Full project documentation |
+Example Commands
+-- Use database  
+USE ecomm;
 
----
+-- View churned vs active customers  
+SELECT ChurnStatus, COUNT(*) FROM customer_churn GROUP BY ChurnStatus;
 
-## ✅ Tools Used
+🧰 Features Implemented
 
-- **MySQL Workbench 8.0+**
-- **MySQL Server**
-- **GitHub** for version control
+Data Cleaning (handling nulls, outliers, and inconsistent values)
 
----
+Standardization of text fields
 
-## ✅ How to Run This Project
+Feature Engineering (ComplaintReceived, ChurnStatus, distance categories)
 
-1. Clone or download the repository  
-2. Open MySQL Workbench  
-3. Run the SQL script step-by-step in your environment  
-4. Use the queries for:
-   - Practice  
-   - Interview prep  
-   - Portfolio demonstration  
+Data Transformation and renaming
 
----
+Exploratory Data Analysis (customer churn insights)
 
-## ✅ Future Enhancements
+Relational Analysis (joining return data with churn dataset)
 
-- Visualization using Power BI / Tableau  
-- Exporting cleaned dataset for ML modeling  
-- Time-series purchase trend analysis  
-- Churn prediction model (Python + SQL)
+💡 Help
 
----
+If you face “safe update mode” errors in MySQL Workbench:
 
-## ✅ Author
+Go to Edit → Preferences → SQL Editor
 
-**Valli Anandhan**  
-Data Analyst | SQL | Python | Power BI  
-GitHub: *https://github.com/vallianand*  
+Uncheck “Safe Updates”
+
+Reconnect to MySQL
+
+👩‍💻 Author
+
+Valli Anandhan
+Data Analyst | SQL | Power BI | Python
+
+GitHub: https://github.com/vallianand
 LinkedIn: https://www.linkedin.com/in/valli-a-89466b20b/
 
----
+🕒 Version History
 
-### If you found this helpful, feel free to star this repository and connect with me on LinkedIn!
+v1.0 – Initial SQL Project Release
+v1.1 – Added Data Cleaning & Transformation
+v1.2 – EDA & Customer Behavior Analysis
+
+📄 License
+
+This project is open-source and free to use for learning and portfolio purposes.
+
+🙌 Acknowledgments
+
+Inspired by real-world e-commerce datasets and SQL data analytics case studies.
