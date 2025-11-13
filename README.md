@@ -1,56 +1,49 @@
-Project Title 
+# Project Title 
+# 📘 E-Commerce Customer Churn SQL Project
 
-E-Commerce Customer Churn SQL Project
+## 📝 Description  
+This project focuses on **data cleaning, transformation, and exploratory analysis** of an e-commerce customer churn dataset using **MySQL**.  
+It explores customer behavior, churn patterns, and purchase insights to support data-driven business decisions.  
 
-📝 Description
+---
 
-This project focuses on data cleaning, transformation, and exploratory analysis of an e-commerce customer churn dataset using MySQL.
-It explores customer behavior, churn patterns, and purchase insights to support data-driven business decisions.
+## ⚙️ Getting Started  
 
-⚙️ Getting Started
-Dependencies
+### 🔧 Dependencies  
+- MySQL Server 8.0+  
+- MySQL Workbench  
+- SQL-compatible environment  
+- GitHub (for version control)  
 
-MySQL Server 8.0+
+### 💻 Installing  
+1. Clone or download the repository.  
+2. Open MySQL Workbench.  
+3. Run the SQL scripts sequentially:  
+   - `ecommerce_customer_churn_project.sql`  
+   - `customer_returns.sql`  
 
-MySQL Workbench
+---
 
-SQL-compatible environment
+## ▶️ Executing Program  
 
-GitHub (for version control)
+### 🚀 How to Run  
+1. Import and execute the SQL file in MySQL Workbench.  
+2. Review each section to understand:  
+   - Data Cleaning  
+   - Feature Engineering  
+   - Exploratory Analysis  
+3. Observe insights like churn trends, payment preferences, and customer segmentation.  
 
-Installing
-
-Clone or download the repository.
-
-Open MySQL Workbench.
-
-Run the SQL scripts sequentially:
-
-ecommerce_customer_churn_project.sql
-
-customer_returns.sql
-
-▶️ Executing Program
-How to Run
-
-Import and execute the SQL file in MySQL Workbench.
-
-Review each section to understand:
-
-Data Cleaning
-
-Feature Engineering
-
-Exploratory Analysis
-
-Observe insights like churn trends, payment preferences, and customer segmentation.
-
-Example Commands
+### 🧩 Example Commands  
+```sql
 -- Use database  
 USE ecomm;
 
 -- View churned vs active customers  
-SELECT ChurnStatus, COUNT(*) FROM customer_churn GROUP BY ChurnStatus;
+SELECT ChurnStatus, COUNT(*) 
+FROM customer_churn 
+GROUP BY ChurnStatus;
+
 
 🧰 Features Implemented
 
@@ -78,7 +71,7 @@ Reconnect to MySQL
 
 👩‍💻 Author
 
-Valli Anandhan
+## valli Anandhan
 Data Analyst | SQL | Power BI | Python
 
 GitHub: https://github.com/vallianand
